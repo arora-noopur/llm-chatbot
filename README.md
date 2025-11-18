@@ -35,7 +35,8 @@ You can run this application either directly on your local machine using Python 
     ```
 
 2.  **Install Dependencies:**
-    [cite_start]Install all required packages from the requirements file[cite: 2].
+    Install all required packages from the requirements file.
+    Install all required packages from the requirements file.
     ```
     pip install -r requirements.txt
     ```
@@ -59,7 +60,7 @@ You can run this application either directly on your local machine using Python 
     ```
 
 2.  **Run the Docker Container:**
-    [cite_start]This command runs the container and maps your local port 5000 to the container's exposed port 5000[cite: 4].
+    This command runs the container and maps your local port 5000 to the container's exposed port 5000.
     ```
     docker run -p 5000:5000 llm-chatbot-app
     ```
